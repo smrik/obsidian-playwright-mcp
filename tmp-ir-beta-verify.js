@@ -67,7 +67,7 @@ const { chromium } = require('playwright');
 
       add('Sidebar leaves preserved when opening dashboard', uiChecks.sidebarPreserved, JSON.stringify(uiChecks));
 
-      await page.screenshot({ path: 'C:/Projects/02-Active-Development/obsidian-playwright-mcp/screenshots/ir-beta-after.png' });
+      await page.screenshot({ path: 'C:/Projects/projects/obsidian-playwright-mcp/screenshots/ir-beta-after.png' });
     }
 
     console.log('MCP-style Obsidian Verification Results:');

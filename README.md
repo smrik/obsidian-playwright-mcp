@@ -32,7 +32,7 @@ Perfect for debugging why a plugin isn't rendering, testing UI state changes, or
      "mcpServers": {
        "obsidian-automation": {
          "command": "node",
-         "args": ["C:/Projects/02-Dormant-or-Ideas/obsidian-playwright-mcp/obsidian-mcp-server.js"]
+         "args": ["C:/Projects/projects/obsidian-playwright-mcp/obsidian-mcp-server.js"]
        }
      }
    }

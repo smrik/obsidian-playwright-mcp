@@ -21,6 +21,6 @@ const { chromium } = require('playwright');
     };
   });
   console.log(JSON.stringify(result, null, 2));
-  await page.screenshot({ path: 'C:/Projects/02-Active-Development/obsidian-playwright-mcp/screenshots/ir-beta-after.png' });
+  await page.screenshot({ path: 'C:/Projects/projects/obsidian-playwright-mcp/screenshots/ir-beta-after.png' });
   await browser.close();
 })();

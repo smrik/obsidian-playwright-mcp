@@ -21,7 +21,7 @@ const { chromium } = require('playwright');
       }
     });
 
-    await page.screenshot({ path: 'C:/Projects/02-Active-Development/obsidian-playwright-mcp/screenshots/ir-before-beta.png' });
+    await page.screenshot({ path: 'C:/Projects/projects/obsidian-playwright-mcp/screenshots/ir-before-beta.png' });
 
     const checks = await page.evaluate(async () => {
       const plugin = app.plugins.plugins['obsidian-incremental-reader'];
@@ -71,7 +71,7 @@ const { chromium } = require('playwright');
     add('Sidebar leaves preserved', checks.sidebarPreserved, `${checks.beforeLeaves} -> ${checks.afterLeaves}`);
 
     await page.waitForTimeout(800);
-    await page.screenshot({ path: 'C:/Projects/02-Active-Development/obsidian-playwright-mcp/screenshots/ir-after-beta.png' });
+    await page.screenshot({ path: 'C:/Projects/projects/obsidian-playwright-mcp/screenshots/ir-after-beta.png' });
 
     add('No incremental-reader console errors during checks', errors.length === 0, errors.slice(0, 3).join(' | '));
 

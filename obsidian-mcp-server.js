@@ -8,7 +8,7 @@ const fs = require('fs');
 const path = require('path');
 
 const DEBUG_PORT = 8315;
-const SCREENSHOT_DIR = 'C:/Projects/02-Active-Development/obsidian-playwright-mcp/screenshots';
+const SCREENSHOT_DIR = 'C:/Projects/projects/obsidian-playwright-mcp/screenshots';
 
 if (!fs.existsSync(SCREENSHOT_DIR)) {
   fs.mkdirSync(SCREENSHOT_DIR, { recursive: true });

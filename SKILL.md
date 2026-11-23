@@ -39,7 +39,7 @@ Run the PowerShell script to start Obsidian with remote debugging enabled:
 
 ```powershell
 # From project directory
-"C:\Projects\02-Active-Development\obsidian-playwright-mcp\launch-obsidian-debug.ps1"
+"C:\Projects\projects\obsidian-playwright-mcp\launch-obsidian-debug.ps1"
 ```
 
 Or manually:
@@ -79,7 +79,7 @@ Add to your MCP config (e.g., `.gemini/antigravity/mcp_config.json` or `.claude/
   "mcpServers": {
     "obsidian-automation": {
       "command": "node",
-      "args": ["C:/Projects/02-Active-Development/obsidian-playwright-mcp/obsidian-mcp-server.js"]
+      "args": ["C:/Projects/projects/obsidian-playwright-mcp/obsidian-mcp-server.js"]
     }
   }
 }
